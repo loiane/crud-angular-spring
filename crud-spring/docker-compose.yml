@@ -1,6 +1,6 @@
 services:
   mysql:
-    image: mysql:8.0
+    image: mysql:8.0.46
     container_name: crud-spring-mysql
     restart: always
     environment:
@@ -12,7 +12,7 @@ services:
       - mysql_data:/var/lib/mysql
 
   phpmyadmin:
-    image: phpmyadmin/phpmyadmin
+    image: phpmyadmin:5.2.3-apache
     container_name: crud-spring-phpmyadmin
     restart: always
     environment:

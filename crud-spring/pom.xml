@@ -16,6 +16,9 @@
 	<description>REST API</description>
 	<properties>
 		<java.version>25</java.version>
+		<springdoc.version>3.2.1</springdoc.version>
+		<archunit.version>1.5.1</archunit.version>
+		<pact-junit5spring.version>4.7.7</pact-junit5spring.version>
 	</properties>
 	
 	<dependencies>
@@ -42,7 +45,7 @@
 		<dependency>
 			<groupId>org.springdoc</groupId>
 			<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
-			<version>3.2.1</version>
+			<version>${springdoc.version}</version>
 		</dependency>
 
 		<dependency>
@@ -99,7 +102,7 @@
 		<dependency>
 			<groupId>com.tngtech.archunit</groupId>
 			<artifactId>archunit-junit5</artifactId>
-			<version>1.5.1</version>
+			<version>${archunit.version}</version>
 			<scope>test</scope>
 		</dependency>
 		<dependency>
@@ -110,13 +113,20 @@
 		<dependency>
 			<groupId>au.com.dius.pact.provider</groupId>
 			<artifactId>junit5spring</artifactId>
-			<version>4.7.7</version>
+			<version>${pact-junit5spring.version}</version>
 			<scope>test</scope>
 		</dependency>
 	</dependencies>
 
 	<build>
 		<plugins>
+			<plugin>
+				<groupId>org.springframework.boot</groupId>
+				<artifactId>spring-boot-maven-plugin</artifactId>
+				<configuration>
+					<excludeDevtools>true</excludeDevtools>
+				</configuration>
+			</plugin>
 			<plugin>
 				<groupId>org.jacoco</groupId>
 				<artifactId>jacoco-maven-plugin</artifactId>
