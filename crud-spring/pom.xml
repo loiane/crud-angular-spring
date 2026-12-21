@@ -16,7 +16,7 @@
 	<description>REST API</description>
 	<properties>
 		<java.version>25</java.version>
-		<springdoc.version>3.2.1</springdoc.version>
+		<springdoc.version>3.3.0</springdoc.version>
 		<archunit.version>1.5.1</archunit.version>
 		<pact-junit5spring.version>4.7.7</pact-junit5spring.version>
 	</properties>
